@@ -1,0 +1,6 @@
+{
+  "name": "DroidRescue",
+  "description": "Professional Android-to-Android USB device recovery, MTP/SAF data extraction, SHA-256 verification, and guided factory reset utility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
